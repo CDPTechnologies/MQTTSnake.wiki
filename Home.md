@@ -5,4 +5,4 @@ Welcome to the MQTTSnake wiki!
 # Introduction
 The goal of this project is to setup and demonstrate a simple MQTT communication using a CDP Application as a broker. We connect to the broker with our phone as a client and a client that the snake game will use to listen for commands.
 
-
+![](https://github.com/CDPTechnologies/MQTTSnake/raw/master/Images/snakeOpera.png)
