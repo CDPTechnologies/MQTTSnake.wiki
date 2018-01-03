@@ -8,7 +8,7 @@ In the app we create a new connection. For our broker we have not set any passwo
 With the CDP Application running and the phone connected to the same network interface, we should be able to connect.
 
 # Connected
-When we are conencted we are able to create buttons and indicators that we can use to send or display information to/from MQTT topics. We will create two buttons that will be used to turn our snake left and right.
+When we are conencted we are able to create buttons and indicators that we can use to send or display information to/from MQTT topics. We will create two buttons that will be used to turn our snake left and right. We want our two buttons to broadcast the values: 2 for left and 3 for right. We want them to broadcast these values to the "dir" topic.
 
 <img src="https://github.com/CDPTechnologies/MQTTSnake/raw/master/Images/phone%20(3).png" width="300" />
 
